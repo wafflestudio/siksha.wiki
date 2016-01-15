@@ -60,7 +60,7 @@
 
 
 ## 서버 통신
-* primary 서버는 와플스튜디오 linode 서버입니다. 서버 계정 정보는 트렐로에 기재해 둘 예정이니, 참고해주세요.
+* primary 서버는 와플스튜디오 linode 서버입니다. 서버 계정 정보가 기재된 파일은 와플스튜디오 드랍박스 공유 폴더에 저장해 둘 예정이니, 참고해주세요.
 * primary 서버에 문제가 생길 것을 대비해 secondary 서버를 두었습니다. 앱은 primary 서버에 먼저 요청을 넣은 뒤, 서버의 응답이 올바르지 않으면 secondary 서버에 요청을 넣습니다.
 * secondary 서버는 현재 이전 개발자의 개인 서버를 이용하고 있습니다. 이후에 맡을 개발팀이 새로운 secondary 서버를 찾아 이용했으면 좋겠습니다. 개인 서버 마련이 힘들다면, 와플 dev 서버를 이용해도 괜찮을 것 같습니다.
 * 서버 운영에 대한 정보는 [https://github.com/wafflestudio/siksha-server/wiki](https://github.com/wafflestudio/siksha-server/wiki)에 기재되어 있습니다.
